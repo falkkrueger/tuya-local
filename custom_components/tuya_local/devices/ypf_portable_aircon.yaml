@@ -1,0 +1,39 @@
+name: Portable air conditioner
+products:
+  - id: jikjkbt21nqbjirm
+    manufacturer: Tuya
+    model: Portable AC YPF series
+entities:
+  - entity: climate
+    dps:
+      - id: 1
+        type: boolean
+        name: hvac_mode
+        optional: true
+        mapping:
+          - dps_val: false
+            value: "off"
+          - dps_val: true
+            value: cool
+      - id: 2
+        type: integer
+        name: temperature
+        optional: true
+        range:
+          min: 16
+          max: 31
+        unit: C
+      - id: 3
+        type: integer
+        name: current_temperature
+      - id: 5
+        type: string
+        name: fan_mode
+        optional: true
+        mapping:
+          - dps_val: "1"
+            value: low
+          - dps_val: "2"
+            value: medium
+          - dps_val: "3"
+            value: high

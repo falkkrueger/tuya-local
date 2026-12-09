@@ -6,6 +6,9 @@ products:
   - id: a1hdk80vjnqwnpk
     manufacturer: Bringer
     model: US-BREF450 Infrared
+  - id: kycla4asyam9e7ix
+    manufacturer: Tuya
+    model: Infrared panel heater
 entities:
   - entity: climate
     translation_key: heater
@@ -45,6 +48,7 @@ entities:
       - id: 6
         type: boolean
         name: preset_mode
+        optional: true
         mapping:
           - dps_val: false
             value: comfort
